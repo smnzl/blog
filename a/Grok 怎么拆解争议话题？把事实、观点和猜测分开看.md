@@ -1,12 +1,10 @@
-# Grok 怎么拆解争议话题？把事实、观点和猜测分开看
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Grok 怎么拆解争议话题？把事实、观点和猜测分开看
 
 [阅读博客版](https://smnzl.github.io/posts/4/)
 

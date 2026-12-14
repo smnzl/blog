@@ -1,12 +1,10 @@
-# Cursor 怎么读懂陌生项目？沿着一个按钮找到相关代码
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Cursor 怎么读懂陌生项目？沿着一个按钮找到相关代码
 
 [阅读博客版](https://smnzl.github.io/posts/15/)
 

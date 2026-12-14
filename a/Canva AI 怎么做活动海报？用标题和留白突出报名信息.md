@@ -1,12 +1,10 @@
-# Canva AI 怎么做活动海报？用标题和留白突出报名信息
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Canva AI 怎么做活动海报？用标题和留白突出报名信息
 
 [阅读博客版](https://smnzl.github.io/posts/20/)
 

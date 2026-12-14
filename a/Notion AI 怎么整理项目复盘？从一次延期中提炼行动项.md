@@ -1,12 +1,10 @@
-# Notion AI 怎么整理项目复盘？从一次延期中提炼行动项
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Notion AI 怎么整理项目复盘？从一次延期中提炼行动项
 
 [阅读博客版](https://smnzl.github.io/posts/14/)
 

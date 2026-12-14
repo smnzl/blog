@@ -1,12 +1,10 @@
-# Gemini 怎么做旅行计划？给三天行程留出下雨的备选方案
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Gemini 怎么做旅行计划？给三天行程留出下雨的备选方案
 
 [阅读博客版](https://smnzl.github.io/posts/3/)
 

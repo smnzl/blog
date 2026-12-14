@@ -1,12 +1,10 @@
-# GitHub Copilot 怎么补单元测试？从购物车满减规则找边界条件
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# GitHub Copilot 怎么补单元测试？从购物车满减规则找边界条件
 
 [阅读博客版](https://smnzl.github.io/posts/16/)
 

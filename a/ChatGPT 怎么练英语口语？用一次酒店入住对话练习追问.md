@@ -1,12 +1,10 @@
-# ChatGPT 怎么练英语口语？用一次酒店入住对话练习追问
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# ChatGPT 怎么练英语口语？用一次酒店入住对话练习追问
 
 [阅读博客版](https://smnzl.github.io/posts/1/)
 

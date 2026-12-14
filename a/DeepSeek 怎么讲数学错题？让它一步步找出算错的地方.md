@@ -1,12 +1,10 @@
-# DeepSeek 怎么讲数学错题？让它一步步找出算错的地方
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# DeepSeek 怎么讲数学错题？让它一步步找出算错的地方
 
 [阅读博客版](https://smnzl.github.io/posts/5/)
 

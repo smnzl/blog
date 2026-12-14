@@ -1,12 +1,10 @@
-# Microsoft Copilot 怎么写项目进度邮件？让收件人看懂需要做什么
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Microsoft Copilot 怎么写项目进度邮件？让收件人看懂需要做什么
 
 [阅读博客版](https://smnzl.github.io/posts/13/)
 

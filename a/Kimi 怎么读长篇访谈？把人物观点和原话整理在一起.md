@@ -1,12 +1,10 @@
-# Kimi 怎么读长篇访谈？把人物观点和原话整理在一起
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Kimi 怎么读长篇访谈？把人物观点和原话整理在一起
 
 [阅读博客版](https://smnzl.github.io/posts/6/)
 

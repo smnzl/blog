@@ -1,12 +1,10 @@
-# Perplexity 搜到的资料可靠吗？从一条引用追到原文
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Perplexity 搜到的资料可靠吗？从一条引用追到原文
 
 [阅读博客版](https://smnzl.github.io/posts/11/)
 

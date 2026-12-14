@@ -1,12 +1,10 @@
-# Midjourney 怎么写提示词？用同一间书房对比三种光线
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Midjourney 怎么写提示词？用同一间书房对比三种光线
 
 [阅读博客版](https://smnzl.github.io/posts/17/)
 

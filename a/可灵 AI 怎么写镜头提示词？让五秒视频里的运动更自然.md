@@ -1,12 +1,10 @@
-# 可灵 AI 怎么写镜头提示词？让五秒视频里的运动更自然
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# 可灵 AI 怎么写镜头提示词？让五秒视频里的运动更自然
 
 [阅读博客版](https://smnzl.github.io/posts/18/)
 

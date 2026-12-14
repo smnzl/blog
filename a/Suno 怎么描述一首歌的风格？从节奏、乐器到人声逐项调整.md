@@ -1,12 +1,10 @@
-# Suno 怎么描述一首歌的风格？从节奏、乐器到人声逐项调整
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# Suno 怎么描述一首歌的风格？从节奏、乐器到人声逐项调整
 
 [阅读博客版](https://smnzl.github.io/posts/19/)
 

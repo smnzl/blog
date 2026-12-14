@@ -1,12 +1,10 @@
-# NotebookLM 怎么准备开卷考试？按教材章节整理复习问题
-
----
-
 **推广**
 
 **[特别推荐 · Roogoo 注册入口](https://bit.ly/bewildcard)**
 
 ---
+
+# NotebookLM 怎么准备开卷考试？按教材章节整理复习问题
 
 [阅读博客版](https://smnzl.github.io/posts/12/)
 
