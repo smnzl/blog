@@ -48,3 +48,11 @@
 这道倒推题最好自己再算一遍。假设列车 18:00 开，打算提前 60 分钟到站，从取完行李到车站预留 60 分钟，回酒店取行李预留 45 分钟，午饭再留 60 分钟。往回推，**最晚 14:15 就得结束散步去吃饭**。这几个数字都是演示用的预算，换成自己查到的路程和候车时间，才是当天该设的闹钟。
 
 如果早上九点已经站在湖边，根本用不着把这段时间填满。走累了就坐下，雨又落下来就提前去吃午饭。那条被划掉的老街，换来了三天里最想要的一个上午。
+
+## 相关文章
+
+- [通义千问怎么整理用户反馈？从十条留言里找出优先改进项](https://github.com/smnzl/blog/blob/main/a/%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E7%94%A8%E6%88%B7%E5%8F%8D%E9%A6%88%EF%BC%9F%E4%BB%8E%E5%8D%81%E6%9D%A1%E7%95%99%E8%A8%80%E9%87%8C%E6%89%BE%E5%87%BA%E4%BC%98%E5%85%88%E6%94%B9%E8%BF%9B%E9%A1%B9.md)
+- [Cursor 怎么读懂陌生项目？沿着一个按钮找到相关代码](https://github.com/smnzl/blog/blob/main/a/Cursor%20%E6%80%8E%E4%B9%88%E8%AF%BB%E6%87%82%E9%99%8C%E7%94%9F%E9%A1%B9%E7%9B%AE%EF%BC%9F%E6%B2%BF%E7%9D%80%E4%B8%80%E4%B8%AA%E6%8C%89%E9%92%AE%E6%89%BE%E5%88%B0%E7%9B%B8%E5%85%B3%E4%BB%A3%E7%A0%81.md)
+- [Notion AI 怎么整理项目复盘？从一次延期中提炼行动项](https://github.com/smnzl/blog/blob/main/a/Notion%20AI%20%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E9%A1%B9%E7%9B%AE%E5%A4%8D%E7%9B%98%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%AC%A1%E5%BB%B6%E6%9C%9F%E4%B8%AD%E6%8F%90%E7%82%BC%E8%A1%8C%E5%8A%A8%E9%A1%B9.md)
+- [可灵 AI 怎么写镜头提示词？让五秒视频里的运动更自然](https://github.com/smnzl/blog/blob/main/a/%E5%8F%AF%E7%81%B5%20AI%20%E6%80%8E%E4%B9%88%E5%86%99%E9%95%9C%E5%A4%B4%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%9F%E8%AE%A9%E4%BA%94%E7%A7%92%E8%A7%86%E9%A2%91%E9%87%8C%E7%9A%84%E8%BF%90%E5%8A%A8%E6%9B%B4%E8%87%AA%E7%84%B6.md)
+- [Gemini 怎么整理会议纪要？把讨论转成决定和待办事项](https://github.com/smnzl/blog/blob/main/a/Gemini%20%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81%EF%BC%9F%E6%8A%8A%E8%AE%A8%E8%AE%BA%E8%BD%AC%E6%88%90%E5%86%B3%E5%AE%9A%E5%92%8C%E5%BE%85%E5%8A%9E%E4%BA%8B%E9%A1%B9.md)

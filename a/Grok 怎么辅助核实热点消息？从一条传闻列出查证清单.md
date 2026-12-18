@@ -47,3 +47,11 @@
 > 我找到这张截图对应的原文了，写的是邻区上周的安排。我们学校明天是否到校，我还没看到新的通知。麻烦大家留意班主任发的消息，有本校原文请贴一下。
 
 这样一来，下一位看到消息的家长知道该等什么，也知道哪张图不用再转。查证清单最有价值的一格，有时正是那格还空着的执行日期。
+
+## 相关文章
+
+- [DeepSeek 怎么讲数学错题？让它一步步找出算错的地方](https://github.com/smnzl/blog/blob/main/a/DeepSeek%20%E6%80%8E%E4%B9%88%E8%AE%B2%E6%95%B0%E5%AD%A6%E9%94%99%E9%A2%98%EF%BC%9F%E8%AE%A9%E5%AE%83%E4%B8%80%E6%AD%A5%E6%AD%A5%E6%89%BE%E5%87%BA%E7%AE%97%E9%94%99%E7%9A%84%E5%9C%B0%E6%96%B9.md)
+- [腾讯元宝怎么做读书笔记？用三个问题检验自己是否读懂](https://github.com/smnzl/blog/blob/main/a/%E8%85%BE%E8%AE%AF%E5%85%83%E5%AE%9D%E6%80%8E%E4%B9%88%E5%81%9A%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BC%9F%E7%94%A8%E4%B8%89%E4%B8%AA%E9%97%AE%E9%A2%98%E6%A3%80%E9%AA%8C%E8%87%AA%E5%B7%B1%E6%98%AF%E5%90%A6%E8%AF%BB%E6%87%82.md)
+- [Claude 怎么改文章？从一段产品介绍看删改前后的区别](https://github.com/smnzl/blog/blob/main/a/Claude%20%E6%80%8E%E4%B9%88%E6%94%B9%E6%96%87%E7%AB%A0%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%AE%B5%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D%E7%9C%8B%E5%88%A0%E6%94%B9%E5%89%8D%E5%90%8E%E7%9A%84%E5%8C%BA%E5%88%AB.md)
+- [ChatGPT 怎么练英语口语？用一次酒店入住对话练习追问](https://github.com/smnzl/blog/blob/main/a/ChatGPT%20%E6%80%8E%E4%B9%88%E7%BB%83%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%EF%BC%9F%E7%94%A8%E4%B8%80%E6%AC%A1%E9%85%92%E5%BA%97%E5%85%A5%E4%BD%8F%E5%AF%B9%E8%AF%9D%E7%BB%83%E4%B9%A0%E8%BF%BD%E9%97%AE.md)
+- [Gemini 怎么做旅行计划？给三天行程留出下雨的备选方案](https://github.com/smnzl/blog/blob/main/a/Gemini%20%E6%80%8E%E4%B9%88%E5%81%9A%E6%97%85%E8%A1%8C%E8%AE%A1%E5%88%92%EF%BC%9F%E7%BB%99%E4%B8%89%E5%A4%A9%E8%A1%8C%E7%A8%8B%E7%95%99%E5%87%BA%E4%B8%8B%E9%9B%A8%E7%9A%84%E5%A4%87%E9%80%89%E6%96%B9%E6%A1%88.md)

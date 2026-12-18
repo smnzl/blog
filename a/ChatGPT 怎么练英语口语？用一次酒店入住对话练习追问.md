@@ -63,3 +63,11 @@
 第二轮里，前台也许会说：“Your room won’t be ready until four.” 如果你仍然脱口而出“提前入住多少钱”，就错过了关键信息。房间四点才好，这时更有用的一句是：“Could I leave my bags here and come back at four?”
 
 练完把屏幕扣下，试着用英语复述自己最后的安排。几点回来、箱子放在哪儿、需不需要付钱，能把这三件事说明白，这场入住对话就有了结果。
+
+## 相关文章
+
+- [Gemini 怎么做旅行计划？给三天行程留出下雨的备选方案](https://github.com/smnzl/blog/blob/main/a/Gemini%20%E6%80%8E%E4%B9%88%E5%81%9A%E6%97%85%E8%A1%8C%E8%AE%A1%E5%88%92%EF%BC%9F%E7%BB%99%E4%B8%89%E5%A4%A9%E8%A1%8C%E7%A8%8B%E7%95%99%E5%87%BA%E4%B8%8B%E9%9B%A8%E7%9A%84%E5%A4%87%E9%80%89%E6%96%B9%E6%A1%88.md)
+- [通义千问怎么整理用户反馈？从十条留言里找出优先改进项](https://github.com/smnzl/blog/blob/main/a/%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E7%94%A8%E6%88%B7%E5%8F%8D%E9%A6%88%EF%BC%9F%E4%BB%8E%E5%8D%81%E6%9D%A1%E7%95%99%E8%A8%80%E9%87%8C%E6%89%BE%E5%87%BA%E4%BC%98%E5%85%88%E6%94%B9%E8%BF%9B%E9%A1%B9.md)
+- [Cursor 怎么读懂陌生项目？沿着一个按钮找到相关代码](https://github.com/smnzl/blog/blob/main/a/Cursor%20%E6%80%8E%E4%B9%88%E8%AF%BB%E6%87%82%E9%99%8C%E7%94%9F%E9%A1%B9%E7%9B%AE%EF%BC%9F%E6%B2%BF%E7%9D%80%E4%B8%80%E4%B8%AA%E6%8C%89%E9%92%AE%E6%89%BE%E5%88%B0%E7%9B%B8%E5%85%B3%E4%BB%A3%E7%A0%81.md)
+- [Notion AI 怎么整理项目复盘？从一次延期中提炼行动项](https://github.com/smnzl/blog/blob/main/a/Notion%20AI%20%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E9%A1%B9%E7%9B%AE%E5%A4%8D%E7%9B%98%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%AC%A1%E5%BB%B6%E6%9C%9F%E4%B8%AD%E6%8F%90%E7%82%BC%E8%A1%8C%E5%8A%A8%E9%A1%B9.md)
+- [可灵 AI 怎么写镜头提示词？让五秒视频里的运动更自然](https://github.com/smnzl/blog/blob/main/a/%E5%8F%AF%E7%81%B5%20AI%20%E6%80%8E%E4%B9%88%E5%86%99%E9%95%9C%E5%A4%B4%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%9F%E8%AE%A9%E4%BA%94%E7%A7%92%E8%A7%86%E9%A2%91%E9%87%8C%E7%9A%84%E8%BF%90%E5%8A%A8%E6%9B%B4%E8%87%AA%E7%84%B6.md)

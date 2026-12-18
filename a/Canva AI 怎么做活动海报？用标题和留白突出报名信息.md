@@ -59,3 +59,11 @@
 导出 PNG 后，按准备发布的方式给自己发一次，看聊天窗口里实际显示的大小。先别放大，试试看能否读出上课时间、集合地点和价格。再换一部手机扫一下收到的图片，确认打开的确实是这期课程，日期和费用也对得上。
 
 最后还有个容易忽略的细节。读者可能正拿着唯一的一部手机看海报。发群时可以在图片后面跟一句“这周带手机就能来，点下面的链接报名”，再单独贴上正式报名页。刚刚被那条街吸引的人，顺手就能把名报了。
+
+## 相关文章
+
+- [NotebookLM 怎么准备开卷考试？按教材章节整理复习问题](https://github.com/smnzl/blog/blob/main/a/NotebookLM%20%E6%80%8E%E4%B9%88%E5%87%86%E5%A4%87%E5%BC%80%E5%8D%B7%E8%80%83%E8%AF%95%EF%BC%9F%E6%8C%89%E6%95%99%E6%9D%90%E7%AB%A0%E8%8A%82%E6%95%B4%E7%90%86%E5%A4%8D%E4%B9%A0%E9%97%AE%E9%A2%98.md)
+- [Grok 怎么拆解争议话题？把事实、观点和猜测分开看](https://github.com/smnzl/blog/blob/main/a/Grok%20%E6%80%8E%E4%B9%88%E6%8B%86%E8%A7%A3%E4%BA%89%E8%AE%AE%E8%AF%9D%E9%A2%98%EF%BC%9F%E6%8A%8A%E4%BA%8B%E5%AE%9E%E3%80%81%E8%A7%82%E7%82%B9%E5%92%8C%E7%8C%9C%E6%B5%8B%E5%88%86%E5%BC%80%E7%9C%8B.md)
+- [Midjourney 怎么写提示词？用同一间书房对比三种光线](https://github.com/smnzl/blog/blob/main/a/Midjourney%20%E6%80%8E%E4%B9%88%E5%86%99%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%9F%E7%94%A8%E5%90%8C%E4%B8%80%E9%97%B4%E4%B9%A6%E6%88%BF%E5%AF%B9%E6%AF%94%E4%B8%89%E7%A7%8D%E5%85%89%E7%BA%BF.md)
+- [Grok 怎么辅助核实热点消息？从一条传闻列出查证清单](https://github.com/smnzl/blog/blob/main/a/Grok%20%E6%80%8E%E4%B9%88%E8%BE%85%E5%8A%A9%E6%A0%B8%E5%AE%9E%E7%83%AD%E7%82%B9%E6%B6%88%E6%81%AF%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%9D%A1%E4%BC%A0%E9%97%BB%E5%88%97%E5%87%BA%E6%9F%A5%E8%AF%81%E6%B8%85%E5%8D%95.md)
+- [DeepSeek 怎么讲数学错题？让它一步步找出算错的地方](https://github.com/smnzl/blog/blob/main/a/DeepSeek%20%E6%80%8E%E4%B9%88%E8%AE%B2%E6%95%B0%E5%AD%A6%E9%94%99%E9%A2%98%EF%BC%9F%E8%AE%A9%E5%AE%83%E4%B8%80%E6%AD%A5%E6%AD%A5%E6%89%BE%E5%87%BA%E7%AE%97%E9%94%99%E7%9A%84%E5%9C%B0%E6%96%B9.md)

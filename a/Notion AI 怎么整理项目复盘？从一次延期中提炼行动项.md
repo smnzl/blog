@@ -59,3 +59,11 @@
 **第二次验收**　下次新增需求时，小周把变更记录和对外回复附到任务卡上。复盘时核对两个时间，估时和决定都应早于交付承诺。
 
 在 Notion 任务库里关联原复盘页。模板更新后，先把状态留在“待实际验证”。等那个分享按钮真的有人提起，再回来看看，团队这次给出的第一句答复有没有变。
+
+## 相关文章
+
+- [可灵 AI 怎么写镜头提示词？让五秒视频里的运动更自然](https://github.com/smnzl/blog/blob/main/a/%E5%8F%AF%E7%81%B5%20AI%20%E6%80%8E%E4%B9%88%E5%86%99%E9%95%9C%E5%A4%B4%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%9F%E8%AE%A9%E4%BA%94%E7%A7%92%E8%A7%86%E9%A2%91%E9%87%8C%E7%9A%84%E8%BF%90%E5%8A%A8%E6%9B%B4%E8%87%AA%E7%84%B6.md)
+- [Gemini 怎么整理会议纪要？把讨论转成决定和待办事项](https://github.com/smnzl/blog/blob/main/a/Gemini%20%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81%EF%BC%9F%E6%8A%8A%E8%AE%A8%E8%AE%BA%E8%BD%AC%E6%88%90%E5%86%B3%E5%AE%9A%E5%92%8C%E5%BE%85%E5%8A%9E%E4%BA%8B%E9%A1%B9.md)
+- [GitHub Copilot 怎么补单元测试？从购物车满减规则找边界条件](https://github.com/smnzl/blog/blob/main/a/GitHub%20Copilot%20%E6%80%8E%E4%B9%88%E8%A1%A5%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95%EF%BC%9F%E4%BB%8E%E8%B4%AD%E7%89%A9%E8%BD%A6%E6%BB%A1%E5%87%8F%E8%A7%84%E5%88%99%E6%89%BE%E8%BE%B9%E7%95%8C%E6%9D%A1%E4%BB%B6.md)
+- [Claude 怎么读长文档？用原文对照表检查摘要是否遗漏关键信息](https://github.com/smnzl/blog/blob/main/a/Claude%20%E6%80%8E%E4%B9%88%E8%AF%BB%E9%95%BF%E6%96%87%E6%A1%A3%EF%BC%9F%E7%94%A8%E5%8E%9F%E6%96%87%E5%AF%B9%E7%85%A7%E8%A1%A8%E6%A3%80%E6%9F%A5%E6%91%98%E8%A6%81%E6%98%AF%E5%90%A6%E9%81%97%E6%BC%8F%E5%85%B3%E9%94%AE%E4%BF%A1%E6%81%AF.md)
+- [Suno 怎么描述一首歌的风格？从节奏、乐器到人声逐项调整](https://github.com/smnzl/blog/blob/main/a/Suno%20%E6%80%8E%E4%B9%88%E6%8F%8F%E8%BF%B0%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E9%A3%8E%E6%A0%BC%EF%BC%9F%E4%BB%8E%E8%8A%82%E5%A5%8F%E3%80%81%E4%B9%90%E5%99%A8%E5%88%B0%E4%BA%BA%E5%A3%B0%E9%80%90%E9%A1%B9%E8%B0%83%E6%95%B4.md)

@@ -56,3 +56,11 @@
 近景里手会自然离开画面。这一版可以用眼神收尾，原来那版则让观众同时看见他的脸和准备离开的手。
 
 写在提示词里的秒数只能表达希望呈现的节奏。剪片时如果要让他在一句台词之后回头，可以把台词尾音对准他目光刚刚偏转的那一刻，再给最后那一眼多留一点时间。五秒里，最让人想知道后续的，或许恰好是他停着没动的那一秒。
+
+## 相关文章
+
+- [Gemini 怎么整理会议纪要？把讨论转成决定和待办事项](https://github.com/smnzl/blog/blob/main/a/Gemini%20%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81%EF%BC%9F%E6%8A%8A%E8%AE%A8%E8%AE%BA%E8%BD%AC%E6%88%90%E5%86%B3%E5%AE%9A%E5%92%8C%E5%BE%85%E5%8A%9E%E4%BA%8B%E9%A1%B9.md)
+- [GitHub Copilot 怎么补单元测试？从购物车满减规则找边界条件](https://github.com/smnzl/blog/blob/main/a/GitHub%20Copilot%20%E6%80%8E%E4%B9%88%E8%A1%A5%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95%EF%BC%9F%E4%BB%8E%E8%B4%AD%E7%89%A9%E8%BD%A6%E6%BB%A1%E5%87%8F%E8%A7%84%E5%88%99%E6%89%BE%E8%BE%B9%E7%95%8C%E6%9D%A1%E4%BB%B6.md)
+- [Claude 怎么读长文档？用原文对照表检查摘要是否遗漏关键信息](https://github.com/smnzl/blog/blob/main/a/Claude%20%E6%80%8E%E4%B9%88%E8%AF%BB%E9%95%BF%E6%96%87%E6%A1%A3%EF%BC%9F%E7%94%A8%E5%8E%9F%E6%96%87%E5%AF%B9%E7%85%A7%E8%A1%A8%E6%A3%80%E6%9F%A5%E6%91%98%E8%A6%81%E6%98%AF%E5%90%A6%E9%81%97%E6%BC%8F%E5%85%B3%E9%94%AE%E4%BF%A1%E6%81%AF.md)
+- [Suno 怎么描述一首歌的风格？从节奏、乐器到人声逐项调整](https://github.com/smnzl/blog/blob/main/a/Suno%20%E6%80%8E%E4%B9%88%E6%8F%8F%E8%BF%B0%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E9%A3%8E%E6%A0%BC%EF%BC%9F%E4%BB%8E%E8%8A%82%E5%A5%8F%E3%80%81%E4%B9%90%E5%99%A8%E5%88%B0%E4%BA%BA%E5%A3%B0%E9%80%90%E9%A1%B9%E8%B0%83%E6%95%B4.md)
+- [文心一言怎么润色通知？把活动时间和报名要求写清楚](https://github.com/smnzl/blog/blob/main/a/%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E6%80%8E%E4%B9%88%E6%B6%A6%E8%89%B2%E9%80%9A%E7%9F%A5%EF%BC%9F%E6%8A%8A%E6%B4%BB%E5%8A%A8%E6%97%B6%E9%97%B4%E5%92%8C%E6%8A%A5%E5%90%8D%E8%A6%81%E6%B1%82%E5%86%99%E6%B8%85%E6%A5%9A.md)

@@ -62,3 +62,11 @@
 电脑里有“第三版”“第三版修改”“第三版最终”三个文件时，正文里写对了版本号，也可能拖错文件。打开草稿里的附件，找一遍那两个页面，试试能不能加批注。如果用的是共享文档，就按小林的权限确认她能否打开和评论。
 
 最后再看一眼抄送栏。假如你其实还想让项目负责人决定能否分批上线，就另写一封，说明哪两页受影响、有哪些选择、最晚何时需要决定。小林可以安心审稿，负责人也不用猜一封抄送邮件里究竟有没有等他拍板的事。
+
+## 相关文章
+
+- [Perplexity 搜到的资料可靠吗？从一条引用追到原文](https://github.com/smnzl/blog/blob/main/a/Perplexity%20%E6%90%9C%E5%88%B0%E7%9A%84%E8%B5%84%E6%96%99%E5%8F%AF%E9%9D%A0%E5%90%97%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%9D%A1%E5%BC%95%E7%94%A8%E8%BF%BD%E5%88%B0%E5%8E%9F%E6%96%87.md)
+- [Canva AI 怎么做活动海报？用标题和留白突出报名信息](https://github.com/smnzl/blog/blob/main/a/Canva%20AI%20%E6%80%8E%E4%B9%88%E5%81%9A%E6%B4%BB%E5%8A%A8%E6%B5%B7%E6%8A%A5%EF%BC%9F%E7%94%A8%E6%A0%87%E9%A2%98%E5%92%8C%E7%95%99%E7%99%BD%E7%AA%81%E5%87%BA%E6%8A%A5%E5%90%8D%E4%BF%A1%E6%81%AF.md)
+- [NotebookLM 怎么准备开卷考试？按教材章节整理复习问题](https://github.com/smnzl/blog/blob/main/a/NotebookLM%20%E6%80%8E%E4%B9%88%E5%87%86%E5%A4%87%E5%BC%80%E5%8D%B7%E8%80%83%E8%AF%95%EF%BC%9F%E6%8C%89%E6%95%99%E6%9D%90%E7%AB%A0%E8%8A%82%E6%95%B4%E7%90%86%E5%A4%8D%E4%B9%A0%E9%97%AE%E9%A2%98.md)
+- [Grok 怎么拆解争议话题？把事实、观点和猜测分开看](https://github.com/smnzl/blog/blob/main/a/Grok%20%E6%80%8E%E4%B9%88%E6%8B%86%E8%A7%A3%E4%BA%89%E8%AE%AE%E8%AF%9D%E9%A2%98%EF%BC%9F%E6%8A%8A%E4%BA%8B%E5%AE%9E%E3%80%81%E8%A7%82%E7%82%B9%E5%92%8C%E7%8C%9C%E6%B5%8B%E5%88%86%E5%BC%80%E7%9C%8B.md)
+- [Midjourney 怎么写提示词？用同一间书房对比三种光线](https://github.com/smnzl/blog/blob/main/a/Midjourney%20%E6%80%8E%E4%B9%88%E5%86%99%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%9F%E7%94%A8%E5%90%8C%E4%B8%80%E9%97%B4%E4%B9%A6%E6%88%BF%E5%AF%B9%E6%AF%94%E4%B8%89%E7%A7%8D%E5%85%89%E7%BA%BF.md)

@@ -51,3 +51,11 @@
 把带编号的版本留在自己的工作笔记里。周一有人问“上周不是说可以上了吗”，你能立刻找到 C 和 F，解释谁确认了文案、谁还在等测试结果。
 
 以后随手记工作时，可以给每件事多留半句话。写完“评审通过”，再补上“通过的是文案，还是整个版本”。周五最后十分钟，这半句话往往比一整段漂亮的总结更有用。
+
+## 相关文章
+
+- [Kimi 怎么读长篇访谈？把人物观点和原话整理在一起](https://github.com/smnzl/blog/blob/main/a/Kimi%20%E6%80%8E%E4%B9%88%E8%AF%BB%E9%95%BF%E7%AF%87%E8%AE%BF%E8%B0%88%EF%BC%9F%E6%8A%8A%E4%BA%BA%E7%89%A9%E8%A7%82%E7%82%B9%E5%92%8C%E5%8E%9F%E8%AF%9D%E6%95%B4%E7%90%86%E5%9C%A8%E4%B8%80%E8%B5%B7.md)
+- [豆包怎么写短视频脚本？用一杯手冲咖啡设计六个镜头](https://github.com/smnzl/blog/blob/main/a/%E8%B1%86%E5%8C%85%E6%80%8E%E4%B9%88%E5%86%99%E7%9F%AD%E8%A7%86%E9%A2%91%E8%84%9A%E6%9C%AC%EF%BC%9F%E7%94%A8%E4%B8%80%E6%9D%AF%E6%89%8B%E5%86%B2%E5%92%96%E5%95%A1%E8%AE%BE%E8%AE%A1%E5%85%AD%E4%B8%AA%E9%95%9C%E5%A4%B4.md)
+- [Microsoft Copilot 怎么写项目进度邮件？让收件人看懂需要做什么](https://github.com/smnzl/blog/blob/main/a/Microsoft%20Copilot%20%E6%80%8E%E4%B9%88%E5%86%99%E9%A1%B9%E7%9B%AE%E8%BF%9B%E5%BA%A6%E9%82%AE%E4%BB%B6%EF%BC%9F%E8%AE%A9%E6%94%B6%E4%BB%B6%E4%BA%BA%E7%9C%8B%E6%87%82%E9%9C%80%E8%A6%81%E5%81%9A%E4%BB%80%E4%B9%88.md)
+- [Perplexity 搜到的资料可靠吗？从一条引用追到原文](https://github.com/smnzl/blog/blob/main/a/Perplexity%20%E6%90%9C%E5%88%B0%E7%9A%84%E8%B5%84%E6%96%99%E5%8F%AF%E9%9D%A0%E5%90%97%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%9D%A1%E5%BC%95%E7%94%A8%E8%BF%BD%E5%88%B0%E5%8E%9F%E6%96%87.md)
+- [Canva AI 怎么做活动海报？用标题和留白突出报名信息](https://github.com/smnzl/blog/blob/main/a/Canva%20AI%20%E6%80%8E%E4%B9%88%E5%81%9A%E6%B4%BB%E5%8A%A8%E6%B5%B7%E6%8A%A5%EF%BC%9F%E7%94%A8%E6%A0%87%E9%A2%98%E5%92%8C%E7%95%99%E7%99%BD%E7%AA%81%E5%87%BA%E6%8A%A5%E5%90%8D%E4%BF%A1%E6%81%AF.md)

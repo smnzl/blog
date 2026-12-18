@@ -61,3 +61,11 @@
 > 七月份，市图书馆东馆周六改为早八点到晚六点开放，周日不变。周末仍开二十小时。对像我这样傍晚六点半才能到的人来说，周六晚上的自习时间没了。公告没有解释调整原因，想问问馆方，附近还有哪家分馆能晚一点闭馆？
 
 最初那句抱怨里，值得被听见的其实是最后这个问题。把数字算对、把猜测拿掉，反而让人更容易看见它。
+
+## 相关文章
+
+- [Midjourney 怎么写提示词？用同一间书房对比三种光线](https://github.com/smnzl/blog/blob/main/a/Midjourney%20%E6%80%8E%E4%B9%88%E5%86%99%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%9F%E7%94%A8%E5%90%8C%E4%B8%80%E9%97%B4%E4%B9%A6%E6%88%BF%E5%AF%B9%E6%AF%94%E4%B8%89%E7%A7%8D%E5%85%89%E7%BA%BF.md)
+- [Grok 怎么辅助核实热点消息？从一条传闻列出查证清单](https://github.com/smnzl/blog/blob/main/a/Grok%20%E6%80%8E%E4%B9%88%E8%BE%85%E5%8A%A9%E6%A0%B8%E5%AE%9E%E7%83%AD%E7%82%B9%E6%B6%88%E6%81%AF%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%9D%A1%E4%BC%A0%E9%97%BB%E5%88%97%E5%87%BA%E6%9F%A5%E8%AF%81%E6%B8%85%E5%8D%95.md)
+- [DeepSeek 怎么讲数学错题？让它一步步找出算错的地方](https://github.com/smnzl/blog/blob/main/a/DeepSeek%20%E6%80%8E%E4%B9%88%E8%AE%B2%E6%95%B0%E5%AD%A6%E9%94%99%E9%A2%98%EF%BC%9F%E8%AE%A9%E5%AE%83%E4%B8%80%E6%AD%A5%E6%AD%A5%E6%89%BE%E5%87%BA%E7%AE%97%E9%94%99%E7%9A%84%E5%9C%B0%E6%96%B9.md)
+- [腾讯元宝怎么做读书笔记？用三个问题检验自己是否读懂](https://github.com/smnzl/blog/blob/main/a/%E8%85%BE%E8%AE%AF%E5%85%83%E5%AE%9D%E6%80%8E%E4%B9%88%E5%81%9A%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BC%9F%E7%94%A8%E4%B8%89%E4%B8%AA%E9%97%AE%E9%A2%98%E6%A3%80%E9%AA%8C%E8%87%AA%E5%B7%B1%E6%98%AF%E5%90%A6%E8%AF%BB%E6%87%82.md)
+- [Claude 怎么改文章？从一段产品介绍看删改前后的区别](https://github.com/smnzl/blog/blob/main/a/Claude%20%E6%80%8E%E4%B9%88%E6%94%B9%E6%96%87%E7%AB%A0%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%AE%B5%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D%E7%9C%8B%E5%88%A0%E6%94%B9%E5%89%8D%E5%90%8E%E7%9A%84%E5%8C%BA%E5%88%AB.md)

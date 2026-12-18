@@ -58,3 +58,11 @@ BPM 表示每分钟的拍数。84 拍意味着一拍大约 0.71 秒，四拍接�
 > 华语独立流行，略带民谣质感，像深夜打给老朋友的一通电话。四拍子，约 84 BPM。木吉他指弹前奏，主歌轻声唱，底鼓稀疏。“花店”后停两拍，问句唱完木吉他再简短回应。温暖的中低音区女声，咬字清楚，问句尾音轻轻上扬。副歌加入贝斯与轻柔鼓组，人声稍微放开。结尾只留下前奏那段吉他旋律。
 
 生成结果未必能精确停满两拍，旋律也可能跟着变化。挑版本时，我会先把歌词收起来，听一遍“花店”后面的空白。如果听到“吗”字时，心里忍不住想替电话那头的人答一句“还在呢”，这一版就值得留下。
+
+## 相关文章
+
+- [文心一言怎么润色通知？把活动时间和报名要求写清楚](https://github.com/smnzl/blog/blob/main/a/%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E6%80%8E%E4%B9%88%E6%B6%A6%E8%89%B2%E9%80%9A%E7%9F%A5%EF%BC%9F%E6%8A%8A%E6%B4%BB%E5%8A%A8%E6%97%B6%E9%97%B4%E5%92%8C%E6%8A%A5%E5%90%8D%E8%A6%81%E6%B1%82%E5%86%99%E6%B8%85%E6%A5%9A.md)
+- [GPT 怎么写周报？把零散工作记录整理成可核对的初稿](https://github.com/smnzl/blog/blob/main/a/GPT%20%E6%80%8E%E4%B9%88%E5%86%99%E5%91%A8%E6%8A%A5%EF%BC%9F%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%8F%AF%E6%A0%B8%E5%AF%B9%E7%9A%84%E5%88%9D%E7%A8%BF.md)
+- [Kimi 怎么读长篇访谈？把人物观点和原话整理在一起](https://github.com/smnzl/blog/blob/main/a/Kimi%20%E6%80%8E%E4%B9%88%E8%AF%BB%E9%95%BF%E7%AF%87%E8%AE%BF%E8%B0%88%EF%BC%9F%E6%8A%8A%E4%BA%BA%E7%89%A9%E8%A7%82%E7%82%B9%E5%92%8C%E5%8E%9F%E8%AF%9D%E6%95%B4%E7%90%86%E5%9C%A8%E4%B8%80%E8%B5%B7.md)
+- [豆包怎么写短视频脚本？用一杯手冲咖啡设计六个镜头](https://github.com/smnzl/blog/blob/main/a/%E8%B1%86%E5%8C%85%E6%80%8E%E4%B9%88%E5%86%99%E7%9F%AD%E8%A7%86%E9%A2%91%E8%84%9A%E6%9C%AC%EF%BC%9F%E7%94%A8%E4%B8%80%E6%9D%AF%E6%89%8B%E5%86%B2%E5%92%96%E5%95%A1%E8%AE%BE%E8%AE%A1%E5%85%AD%E4%B8%AA%E9%95%9C%E5%A4%B4.md)
+- [Microsoft Copilot 怎么写项目进度邮件？让收件人看懂需要做什么](https://github.com/smnzl/blog/blob/main/a/Microsoft%20Copilot%20%E6%80%8E%E4%B9%88%E5%86%99%E9%A1%B9%E7%9B%AE%E8%BF%9B%E5%BA%A6%E9%82%AE%E4%BB%B6%EF%BC%9F%E8%AE%A9%E6%94%B6%E4%BB%B6%E4%BA%BA%E7%9C%8B%E6%87%82%E9%9C%80%E8%A6%81%E5%81%9A%E4%BB%80%E4%B9%88.md)

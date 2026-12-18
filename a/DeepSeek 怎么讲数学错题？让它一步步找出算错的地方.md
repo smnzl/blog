@@ -78,3 +78,11 @@
 比如遇到 `−3(x − 2)`，先在草稿上画两条小弧线，从 −3 分别连向 x 和 −2。第一项得到 −3x，第二项是负数乘负数，得到 +6。写出 `−3x + 6`，才算把两条线都走完了。
 
 这道错题留在本子上，最值得圈起来的是最初漏掉的那条线。下次看到括号，先把它画出来。等到验算，再把手指放回原题那一行。
+
+## 相关文章
+
+- [腾讯元宝怎么做读书笔记？用三个问题检验自己是否读懂](https://github.com/smnzl/blog/blob/main/a/%E8%85%BE%E8%AE%AF%E5%85%83%E5%AE%9D%E6%80%8E%E4%B9%88%E5%81%9A%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BC%9F%E7%94%A8%E4%B8%89%E4%B8%AA%E9%97%AE%E9%A2%98%E6%A3%80%E9%AA%8C%E8%87%AA%E5%B7%B1%E6%98%AF%E5%90%A6%E8%AF%BB%E6%87%82.md)
+- [Claude 怎么改文章？从一段产品介绍看删改前后的区别](https://github.com/smnzl/blog/blob/main/a/Claude%20%E6%80%8E%E4%B9%88%E6%94%B9%E6%96%87%E7%AB%A0%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%AE%B5%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D%E7%9C%8B%E5%88%A0%E6%94%B9%E5%89%8D%E5%90%8E%E7%9A%84%E5%8C%BA%E5%88%AB.md)
+- [ChatGPT 怎么练英语口语？用一次酒店入住对话练习追问](https://github.com/smnzl/blog/blob/main/a/ChatGPT%20%E6%80%8E%E4%B9%88%E7%BB%83%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%EF%BC%9F%E7%94%A8%E4%B8%80%E6%AC%A1%E9%85%92%E5%BA%97%E5%85%A5%E4%BD%8F%E5%AF%B9%E8%AF%9D%E7%BB%83%E4%B9%A0%E8%BF%BD%E9%97%AE.md)
+- [Gemini 怎么做旅行计划？给三天行程留出下雨的备选方案](https://github.com/smnzl/blog/blob/main/a/Gemini%20%E6%80%8E%E4%B9%88%E5%81%9A%E6%97%85%E8%A1%8C%E8%AE%A1%E5%88%92%EF%BC%9F%E7%BB%99%E4%B8%89%E5%A4%A9%E8%A1%8C%E7%A8%8B%E7%95%99%E5%87%BA%E4%B8%8B%E9%9B%A8%E7%9A%84%E5%A4%87%E9%80%89%E6%96%B9%E6%A1%88.md)
+- [通义千问怎么整理用户反馈？从十条留言里找出优先改进项](https://github.com/smnzl/blog/blob/main/a/%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E7%94%A8%E6%88%B7%E5%8F%8D%E9%A6%88%EF%BC%9F%E4%BB%8E%E5%8D%81%E6%9D%A1%E7%95%99%E8%A8%80%E9%87%8C%E6%89%BE%E5%87%BA%E4%BC%98%E5%85%88%E6%94%B9%E8%BF%9B%E9%A1%B9.md)

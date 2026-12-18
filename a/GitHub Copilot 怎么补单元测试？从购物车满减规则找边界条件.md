@@ -86,3 +86,11 @@ if __name__ == '__main__':
 现在只在练习文件里把 `>= 20000` 改成 `> 20000`，再跑一次。失败的那一行会指出商品小计是 20000 分，程序收了 19000 分，预期是 17000 分。多收的 20 元，刚好就是两档优惠的差额。
 
 把等号补回去再跑一遍。以后再有人调整优惠金额，翻开这几张小票，就能看到顾客在跨过门槛的那一刻究竟该付多少钱。
+
+## 相关文章
+
+- [Claude 怎么读长文档？用原文对照表检查摘要是否遗漏关键信息](https://github.com/smnzl/blog/blob/main/a/Claude%20%E6%80%8E%E4%B9%88%E8%AF%BB%E9%95%BF%E6%96%87%E6%A1%A3%EF%BC%9F%E7%94%A8%E5%8E%9F%E6%96%87%E5%AF%B9%E7%85%A7%E8%A1%A8%E6%A3%80%E6%9F%A5%E6%91%98%E8%A6%81%E6%98%AF%E5%90%A6%E9%81%97%E6%BC%8F%E5%85%B3%E9%94%AE%E4%BF%A1%E6%81%AF.md)
+- [Suno 怎么描述一首歌的风格？从节奏、乐器到人声逐项调整](https://github.com/smnzl/blog/blob/main/a/Suno%20%E6%80%8E%E4%B9%88%E6%8F%8F%E8%BF%B0%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E9%A3%8E%E6%A0%BC%EF%BC%9F%E4%BB%8E%E8%8A%82%E5%A5%8F%E3%80%81%E4%B9%90%E5%99%A8%E5%88%B0%E4%BA%BA%E5%A3%B0%E9%80%90%E9%A1%B9%E8%B0%83%E6%95%B4.md)
+- [文心一言怎么润色通知？把活动时间和报名要求写清楚](https://github.com/smnzl/blog/blob/main/a/%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E6%80%8E%E4%B9%88%E6%B6%A6%E8%89%B2%E9%80%9A%E7%9F%A5%EF%BC%9F%E6%8A%8A%E6%B4%BB%E5%8A%A8%E6%97%B6%E9%97%B4%E5%92%8C%E6%8A%A5%E5%90%8D%E8%A6%81%E6%B1%82%E5%86%99%E6%B8%85%E6%A5%9A.md)
+- [GPT 怎么写周报？把零散工作记录整理成可核对的初稿](https://github.com/smnzl/blog/blob/main/a/GPT%20%E6%80%8E%E4%B9%88%E5%86%99%E5%91%A8%E6%8A%A5%EF%BC%9F%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%8F%AF%E6%A0%B8%E5%AF%B9%E7%9A%84%E5%88%9D%E7%A8%BF.md)
+- [Kimi 怎么读长篇访谈？把人物观点和原话整理在一起](https://github.com/smnzl/blog/blob/main/a/Kimi%20%E6%80%8E%E4%B9%88%E8%AF%BB%E9%95%BF%E7%AF%87%E8%AE%BF%E8%B0%88%EF%BC%9F%E6%8A%8A%E4%BA%BA%E7%89%A9%E8%A7%82%E7%82%B9%E5%92%8C%E5%8E%9F%E8%AF%9D%E6%95%B4%E7%90%86%E5%9C%A8%E4%B8%80%E8%B5%B7.md)

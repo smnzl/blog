@@ -45,3 +45,11 @@
 如果这组图用来介绍书房布置，我会挑阴天那张，读者能看清木头、杯子和书架。配一篇讲深夜独处的随笔，台灯下只剩一小圈亮光，反倒让人愿意坐下来。
 
 至于开头那张封面，筛选时可以把图缩到专栏里实际显示的大小。小图上还能一眼看到一半明亮、一半落在阴影里的书页，推门时那短短几秒的黄昏，就留住了。
+
+## 相关文章
+
+- [Grok 怎么辅助核实热点消息？从一条传闻列出查证清单](https://github.com/smnzl/blog/blob/main/a/Grok%20%E6%80%8E%E4%B9%88%E8%BE%85%E5%8A%A9%E6%A0%B8%E5%AE%9E%E7%83%AD%E7%82%B9%E6%B6%88%E6%81%AF%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%9D%A1%E4%BC%A0%E9%97%BB%E5%88%97%E5%87%BA%E6%9F%A5%E8%AF%81%E6%B8%85%E5%8D%95.md)
+- [DeepSeek 怎么讲数学错题？让它一步步找出算错的地方](https://github.com/smnzl/blog/blob/main/a/DeepSeek%20%E6%80%8E%E4%B9%88%E8%AE%B2%E6%95%B0%E5%AD%A6%E9%94%99%E9%A2%98%EF%BC%9F%E8%AE%A9%E5%AE%83%E4%B8%80%E6%AD%A5%E6%AD%A5%E6%89%BE%E5%87%BA%E7%AE%97%E9%94%99%E7%9A%84%E5%9C%B0%E6%96%B9.md)
+- [腾讯元宝怎么做读书笔记？用三个问题检验自己是否读懂](https://github.com/smnzl/blog/blob/main/a/%E8%85%BE%E8%AE%AF%E5%85%83%E5%AE%9D%E6%80%8E%E4%B9%88%E5%81%9A%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BC%9F%E7%94%A8%E4%B8%89%E4%B8%AA%E9%97%AE%E9%A2%98%E6%A3%80%E9%AA%8C%E8%87%AA%E5%B7%B1%E6%98%AF%E5%90%A6%E8%AF%BB%E6%87%82.md)
+- [Claude 怎么改文章？从一段产品介绍看删改前后的区别](https://github.com/smnzl/blog/blob/main/a/Claude%20%E6%80%8E%E4%B9%88%E6%94%B9%E6%96%87%E7%AB%A0%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%AE%B5%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D%E7%9C%8B%E5%88%A0%E6%94%B9%E5%89%8D%E5%90%8E%E7%9A%84%E5%8C%BA%E5%88%AB.md)
+- [ChatGPT 怎么练英语口语？用一次酒店入住对话练习追问](https://github.com/smnzl/blog/blob/main/a/ChatGPT%20%E6%80%8E%E4%B9%88%E7%BB%83%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%EF%BC%9F%E7%94%A8%E4%B8%80%E6%AC%A1%E9%85%92%E5%BA%97%E5%85%A5%E4%BD%8F%E5%AF%B9%E8%AF%9D%E7%BB%83%E4%B9%A0%E8%BF%BD%E9%97%AE.md)

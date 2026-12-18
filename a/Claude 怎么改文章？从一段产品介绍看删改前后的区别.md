@@ -59,3 +59,11 @@
 只给他看这两句话，问：“你能查下个月吗？选好时间，其他人会立刻收到邮件吗？”
 
 如果他回答“这里只说了未来七天，发送前还要确认”，最容易出错的两个边界就传达到了。至于能不能自动挑出半小时的空档，文案没有替产品许诺。这种留白，比多写一句“智能安排一切”更能帮读者做决定。
+
+## 相关文章
+
+- [ChatGPT 怎么练英语口语？用一次酒店入住对话练习追问](https://github.com/smnzl/blog/blob/main/a/ChatGPT%20%E6%80%8E%E4%B9%88%E7%BB%83%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%EF%BC%9F%E7%94%A8%E4%B8%80%E6%AC%A1%E9%85%92%E5%BA%97%E5%85%A5%E4%BD%8F%E5%AF%B9%E8%AF%9D%E7%BB%83%E4%B9%A0%E8%BF%BD%E9%97%AE.md)
+- [Gemini 怎么做旅行计划？给三天行程留出下雨的备选方案](https://github.com/smnzl/blog/blob/main/a/Gemini%20%E6%80%8E%E4%B9%88%E5%81%9A%E6%97%85%E8%A1%8C%E8%AE%A1%E5%88%92%EF%BC%9F%E7%BB%99%E4%B8%89%E5%A4%A9%E8%A1%8C%E7%A8%8B%E7%95%99%E5%87%BA%E4%B8%8B%E9%9B%A8%E7%9A%84%E5%A4%87%E9%80%89%E6%96%B9%E6%A1%88.md)
+- [通义千问怎么整理用户反馈？从十条留言里找出优先改进项](https://github.com/smnzl/blog/blob/main/a/%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E7%94%A8%E6%88%B7%E5%8F%8D%E9%A6%88%EF%BC%9F%E4%BB%8E%E5%8D%81%E6%9D%A1%E7%95%99%E8%A8%80%E9%87%8C%E6%89%BE%E5%87%BA%E4%BC%98%E5%85%88%E6%94%B9%E8%BF%9B%E9%A1%B9.md)
+- [Cursor 怎么读懂陌生项目？沿着一个按钮找到相关代码](https://github.com/smnzl/blog/blob/main/a/Cursor%20%E6%80%8E%E4%B9%88%E8%AF%BB%E6%87%82%E9%99%8C%E7%94%9F%E9%A1%B9%E7%9B%AE%EF%BC%9F%E6%B2%BF%E7%9D%80%E4%B8%80%E4%B8%AA%E6%8C%89%E9%92%AE%E6%89%BE%E5%88%B0%E7%9B%B8%E5%85%B3%E4%BB%A3%E7%A0%81.md)
+- [Notion AI 怎么整理项目复盘？从一次延期中提炼行动项](https://github.com/smnzl/blog/blob/main/a/Notion%20AI%20%E6%80%8E%E4%B9%88%E6%95%B4%E7%90%86%E9%A1%B9%E7%9B%AE%E5%A4%8D%E7%9B%98%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%AC%A1%E5%BB%B6%E6%9C%9F%E4%B8%AD%E6%8F%90%E7%82%BC%E8%A1%8C%E5%8A%A8%E9%A1%B9.md)

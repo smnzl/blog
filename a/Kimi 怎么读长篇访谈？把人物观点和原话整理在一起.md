@@ -59,3 +59,11 @@
 > 剧团今年暂停外地演出，本地演出照常。谈到明年的安排，负责巡演的小周说，团队已向两家剧场询问档期，尚未签约。团长林岚说，“要看年底的预算。够的话，我们想先去一座城市试演。”
 
 开头那句搜不到的承诺消失了，留下的细节反而更多。读者知道剧团已经走到哪一步，也知道下一次采访，最值得问的是年底那笔预算有没有着落。
+
+## 相关文章
+
+- [豆包怎么写短视频脚本？用一杯手冲咖啡设计六个镜头](https://github.com/smnzl/blog/blob/main/a/%E8%B1%86%E5%8C%85%E6%80%8E%E4%B9%88%E5%86%99%E7%9F%AD%E8%A7%86%E9%A2%91%E8%84%9A%E6%9C%AC%EF%BC%9F%E7%94%A8%E4%B8%80%E6%9D%AF%E6%89%8B%E5%86%B2%E5%92%96%E5%95%A1%E8%AE%BE%E8%AE%A1%E5%85%AD%E4%B8%AA%E9%95%9C%E5%A4%B4.md)
+- [Microsoft Copilot 怎么写项目进度邮件？让收件人看懂需要做什么](https://github.com/smnzl/blog/blob/main/a/Microsoft%20Copilot%20%E6%80%8E%E4%B9%88%E5%86%99%E9%A1%B9%E7%9B%AE%E8%BF%9B%E5%BA%A6%E9%82%AE%E4%BB%B6%EF%BC%9F%E8%AE%A9%E6%94%B6%E4%BB%B6%E4%BA%BA%E7%9C%8B%E6%87%82%E9%9C%80%E8%A6%81%E5%81%9A%E4%BB%80%E4%B9%88.md)
+- [Perplexity 搜到的资料可靠吗？从一条引用追到原文](https://github.com/smnzl/blog/blob/main/a/Perplexity%20%E6%90%9C%E5%88%B0%E7%9A%84%E8%B5%84%E6%96%99%E5%8F%AF%E9%9D%A0%E5%90%97%EF%BC%9F%E4%BB%8E%E4%B8%80%E6%9D%A1%E5%BC%95%E7%94%A8%E8%BF%BD%E5%88%B0%E5%8E%9F%E6%96%87.md)
+- [Canva AI 怎么做活动海报？用标题和留白突出报名信息](https://github.com/smnzl/blog/blob/main/a/Canva%20AI%20%E6%80%8E%E4%B9%88%E5%81%9A%E6%B4%BB%E5%8A%A8%E6%B5%B7%E6%8A%A5%EF%BC%9F%E7%94%A8%E6%A0%87%E9%A2%98%E5%92%8C%E7%95%99%E7%99%BD%E7%AA%81%E5%87%BA%E6%8A%A5%E5%90%8D%E4%BF%A1%E6%81%AF.md)
+- [NotebookLM 怎么准备开卷考试？按教材章节整理复习问题](https://github.com/smnzl/blog/blob/main/a/NotebookLM%20%E6%80%8E%E4%B9%88%E5%87%86%E5%A4%87%E5%BC%80%E5%8D%B7%E8%80%83%E8%AF%95%EF%BC%9F%E6%8C%89%E6%95%99%E6%9D%90%E7%AB%A0%E8%8A%82%E6%95%B4%E7%90%86%E5%A4%8D%E4%B9%A0%E9%97%AE%E9%A2%98.md)

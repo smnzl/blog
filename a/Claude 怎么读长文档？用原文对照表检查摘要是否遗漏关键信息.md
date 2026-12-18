@@ -50,3 +50,11 @@ Claude 回答问题时能参考的信息有一定范围，通常称为上下文�
 回到周四早晨。你现在最该翻的是第十二页。自行订房，仍可按周五的期限准备材料。如果需要公司订房，周三的期限已经过去，马上向人事部确认能否补交，别等到周五才发现问题。
 
 这就是核对摘要最省力的地方。十二页纸不必每次都重读，但你知道哪一页值得亲自看，哪几个字会改变今天的决定。
+
+## 相关文章
+
+- [Suno 怎么描述一首歌的风格？从节奏、乐器到人声逐项调整](https://github.com/smnzl/blog/blob/main/a/Suno%20%E6%80%8E%E4%B9%88%E6%8F%8F%E8%BF%B0%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E9%A3%8E%E6%A0%BC%EF%BC%9F%E4%BB%8E%E8%8A%82%E5%A5%8F%E3%80%81%E4%B9%90%E5%99%A8%E5%88%B0%E4%BA%BA%E5%A3%B0%E9%80%90%E9%A1%B9%E8%B0%83%E6%95%B4.md)
+- [文心一言怎么润色通知？把活动时间和报名要求写清楚](https://github.com/smnzl/blog/blob/main/a/%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E6%80%8E%E4%B9%88%E6%B6%A6%E8%89%B2%E9%80%9A%E7%9F%A5%EF%BC%9F%E6%8A%8A%E6%B4%BB%E5%8A%A8%E6%97%B6%E9%97%B4%E5%92%8C%E6%8A%A5%E5%90%8D%E8%A6%81%E6%B1%82%E5%86%99%E6%B8%85%E6%A5%9A.md)
+- [GPT 怎么写周报？把零散工作记录整理成可核对的初稿](https://github.com/smnzl/blog/blob/main/a/GPT%20%E6%80%8E%E4%B9%88%E5%86%99%E5%91%A8%E6%8A%A5%EF%BC%9F%E6%8A%8A%E9%9B%B6%E6%95%A3%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BD%95%E6%95%B4%E7%90%86%E6%88%90%E5%8F%AF%E6%A0%B8%E5%AF%B9%E7%9A%84%E5%88%9D%E7%A8%BF.md)
+- [Kimi 怎么读长篇访谈？把人物观点和原话整理在一起](https://github.com/smnzl/blog/blob/main/a/Kimi%20%E6%80%8E%E4%B9%88%E8%AF%BB%E9%95%BF%E7%AF%87%E8%AE%BF%E8%B0%88%EF%BC%9F%E6%8A%8A%E4%BA%BA%E7%89%A9%E8%A7%82%E7%82%B9%E5%92%8C%E5%8E%9F%E8%AF%9D%E6%95%B4%E7%90%86%E5%9C%A8%E4%B8%80%E8%B5%B7.md)
+- [豆包怎么写短视频脚本？用一杯手冲咖啡设计六个镜头](https://github.com/smnzl/blog/blob/main/a/%E8%B1%86%E5%8C%85%E6%80%8E%E4%B9%88%E5%86%99%E7%9F%AD%E8%A7%86%E9%A2%91%E8%84%9A%E6%9C%AC%EF%BC%9F%E7%94%A8%E4%B8%80%E6%9D%AF%E6%89%8B%E5%86%B2%E5%92%96%E5%95%A1%E8%AE%BE%E8%AE%A1%E5%85%AD%E4%B8%AA%E9%95%9C%E5%A4%B4.md)
