@@ -8,68 +8,58 @@
 
 [阅读博客版](https://smnzl.github.io/posts/1/)
 
-用 ChatGPT 练口语，最值得练的不是背一整段自我介绍，而是听完对方一句话，立刻追问还没弄清的细节。酒店入住很适合这种练习：时间、行李和费用都会影响你的决定。下面用一次提前到店，把“听懂—追问—做决定”走一遍。
+上午十一点，你拖着两个箱子到了酒店。前台查完预订，笑着说：“We can get you into a room now, if you like.”
 
-## 先设场景，并限制每次只说一句
+你听懂了，房间已经有了。可要是马上回答“Yes, please”，会不会多付一笔提前入住费？
 
-语音对话最接近真实交流。如果当前不能使用语音，就先大声说出英语，再把同一句打字发出去，避免只在心里默读。开始前把角色和规则讲清楚：
+这个停顿很适合拿来练英语口语。背过的入住对话通常到拿房卡就结束了，真正站在前台时，最有用的往往是自己临时补上的那一句。
 
-> 请用英语扮演酒店前台，我是来办理入住的客人。现在是中午十二点，我订了两晚，想提前入住。请用日常英语交谈，每次只说一两句，然后等我回应。不要替我说台词，也不要提前讲完所有入住信息。除非我说“暂停”，否则先不要纠正我的英语。现在请你先开口。
+## 给前台一个你不知道的答案
 
-另外私下设定一个前台并不知道的条件：你一点要出门吃饭，三点才能回来。这个条件会迫使你比较对方给出的时间，而不是机械地回答 Yes 或 Thank you。
+打开 ChatGPT，试着让它只演前台。能用语音就直接说，不方便开口时也可以先对着屏幕说一遍，再把自己说的话打出来。第一轮不要让它把两个人的台词都写好。
 
-如果它一次说得太长，就打断并重复规则：“Please say only one or two sentences.” 练习的重点是你来接话，不是让它表演完整对话。
+> 你扮演酒店前台，我是上午十一点到店的客人，预订了两晚。请为这家虚构的酒店设定正常入住时间、提前入住条件和行李寄存规则，暂时不要告诉我。我问到哪一项你再回答哪一项。全程用英语，每次说一两句就停下来等我。听到我说“结束练习”再用中文反馈。
 
-## 从“房间还没好”连续追问
+自己开口时，一句 “Hi, I have a reservation under Chen. Is it possible to check in early?” 就够了。接下来，把注意力放到对方的回答上。能不能提前入住、是否收费、多少钱，是三个不同的问题。
 
-先遮住下面的客人台词，只看前台的回答，自己试说一句，再对照。
+## 听到可以入住，先追问费用
 
-**前台：** Welcome! How can I help you?
+假设这次模拟中，前台说的正是开头那句话。你可以顺着往下问：
 
-**你：** Hi, I have a reservation under Li. Is it possible to check in early?
+**你**　That would be great. Is there an extra charge for checking in early?
 
-**前台：** Let me check. I'm afraid your room isn't ready yet.
+**前台**　Yes, it’s twenty dollars.
 
-isn't ready yet 只说明现在不能进房，没有说明要等多久。先问时间：
+**你**　Is that a one-time fee or twenty dollars per night?
 
-**你：** Do you know roughly when it'll be ready?
+**前台**　It’s a one-time fee for early check-in.
 
-**前台：** It should be ready around two.
+第一句里的 “That would be great” 表达了兴趣，后面接一个问题，先把费用问清楚。第二次追问把两个可能的答案都摆出来了。就算你没听清 “one-time”，也有机会从 “per night” 判断对方在解释哪一项。
 
-around two 是两点左右，不是精确承诺，而且那时你还在外面。下一句要同时说出自己的限制和需要：
+如果语速太快，不必把整段对话推倒重来。可以直接说：“Sorry, did you say twenty dollars in total?” 这句把你听到的金额和自己的理解一并交给了对方。
 
-**你：** I'll be out until three. Can I leave my bags here until then?
+## 不想多付钱，怎么把话接到寄存行李上？
 
-**前台：** Of course. We can store them for you.
+假设你中午要和朋友吃饭，暂时用不着房间。眼前真正的问题变成了两个箱子怎么办。
 
-前台同意保管行李，但还没说是否收费。用 that 指代上一句的服务，不必把事情重讲一遍：
+**你**　I think I’ll wait. What time can I check in without the extra fee?
 
-**你：** Is there a fee for that?
+**前台**　You can check in from three this afternoon.
 
-问到这里，你已经能决定：如果两点左右可入住、行李可寄存且费用可接受，就先去吃饭；否则继续问别的选择。追问要服务于决定，而不是为了多说几句。
+**你**　Could you hold these two bags for me until then?
 
-## 没听清时，只确认一个点
+**前台**　Of course. We can keep them here free of charge.
 
-语音里最常见的问题是听清了话题，却没抓准细节。数字不清楚时，给出两个选项：
+**你**　Great, thank you. Do I need a ticket to pick them up?
 
-> Sorry, did you say two or three?
+这里的 “until then” 指刚才说的下午三点。你刚听到一个时间，转身就把它用进了下一个问题里。再把这一轮从头读一遍，会发现后面三句都和最初背的“我要办理入住”不一样了。
 
-数字听清了，但不确定两点是预计还是保证，就确认含义：
+## 第二轮，只换掉前台的一句回答
 
-> So is two o'clock an estimate?
+对 ChatGPT 说：
 
-完全没听懂时，不要假装听懂，也不必长篇道歉，直接请对方慢一点：
+> 结束练习。请引用我说过的一句英语，指出哪里可能让前台误解，给一个更自然的说法。然后重新演一遍，这次改变一个条件，不要提前告诉我改了什么。
 
-> Sorry, could you say that more slowly?
+第二轮里，前台也许会说：“Your room won’t be ready until four.” 如果你仍然脱口而出“提前入住多少钱”，就错过了关键信息。房间四点才好，这时更有用的一句是：“Could I leave my bags here and come back at four?”
 
-这三句分别解决“哪个数字”“什么意思”和“整句没懂”。先判断自己卡在哪里，再选最短的一问。
-
-## 复盘后换条件，再独立练一轮
-
-一轮结束后说“暂停”，把纠正留到这时，避免边说边被打断：
-
-> 请从我刚才说过的英语里选出两句最值得改进的表达，列出原句和更自然的说法，并用中文简要解释差别。再指出一个我本可以追问、但没有问到的细节，先不要给英文，让我自己试着问。
-
-第二轮不要重复旧台词。仍是提前入住，但要求前台改口，例如房间已经整理好，不过提前入住需要另外收费。你需要自己问清金额、从几点起不再收费，以及行李能否先寄存。
-
-结束时用三个问题检查：我有没有听出对方的新信息？下一问是不是针对这个信息？得到回答后，我能不能决定等待、付费或先离开？三个答案都是肯定的，这次练习就完成了。
+练完把屏幕扣下，试着用英语复述自己最后的安排。几点回来、箱子放在哪儿、需不需要付钱，能把这三件事说明白，这场入住对话就有了结果。
